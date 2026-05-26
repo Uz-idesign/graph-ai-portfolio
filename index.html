@@ -72,8 +72,14 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
                 <div class="flex-shrink-0 flex items-center gap-3">
-                    <div class="h-10 w-10 rounded-full gradient-bg flex items-center justify-center text-goldBrand-400 font-bold border-2 border-goldBrand-500">
-                        AB
+                    <!-- Nav Circular Avatar -->
+                    <div class="relative h-11 w-11 rounded-full overflow-hidden border-2 border-goldBrand-500 shadow-md">
+                        <img 
+                            src="https://raw.githubusercontent.com/Uz-idesign/graph-ai-portfolio/main/Photo%20passport.jpg" 
+                            alt="Dr. Achikanu U. Benjamin" 
+                            class="h-full w-full object-cover"
+                            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=150&h=150';"
+                        >
                     </div>
                     <div>
                         <span class="font-bold text-lg tracking-tight text-tealBrand-900 block leading-tight">Dr. Benjamin Achikanu</span>
@@ -110,7 +116,7 @@
     </nav>
 
     <!-- HERO SECTION -->
-    <header class="gradient-bg pt-32 pb-24 md:pt-44 md:pb-40 relative overflow-hidden text-white">
+    <header class="gradient-bg pt-32 pb-24 md:pt-40 md:pb-36 relative overflow-hidden text-white">
         <!-- Abstract Background Shapes -->
         <div class="absolute inset-0 opacity-10">
             <div class="absolute top-10 right-10 w-96 h-96 rounded-full bg-teal-400 blur-3xl"></div>
@@ -121,21 +127,42 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 <!-- Text Area -->
                 <div class="lg:col-span-7 space-y-6">
-                    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-goldBrand-400 text-sm font-semibold tracking-wider uppercase">
-                        <i class="fa-solid fa-wand-magic-sparkles"></i> AI-Powered Healthcare Innovation
-                    </span>
-                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-2">
+                        <!-- Premium Circular Profile Avatar of Dr. Achikanu U. Benjamin -->
+                        <div class="relative group">
+                            <!-- Animated outer gradient glow ring -->
+                            <div class="absolute -inset-1 rounded-full bg-gradient-to-r from-goldBrand-400 to-tealBrand-100 opacity-75 blur-md group-hover:opacity-100 transition-opacity duration-500"></div>
+                            <!-- Core Circular Image Container -->
+                            <div class="relative h-24 w-24 sm:h-28 sm:w-28 rounded-full overflow-hidden border-4 border-goldBrand-400 bg-tealBrand-800 shadow-xl">
+                                <img 
+                                    src="https://raw.githubusercontent.com/Uz-idesign/graph-ai-portfolio/main/Photo%20passport.jpg" 
+                                    alt="Dr. Achikanu U. Benjamin Profile Photo" 
+                                    class="h-full w-full object-cover transform hover:scale-105 transition-transform duration-500"
+                                    onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=300&h=300';"
+                                >
+                            </div>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-goldBrand-400 text-xs font-semibold tracking-wider uppercase">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> AI-Powered Healthcare Innovation
+                            </span>
+                            <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-white block">Dr. Achikanu U. Benjamin</h2>
+                            <p class="text-xs sm:text-sm text-slate-300">Doctor of Optometry & MSc Public Health Professional</p>
+                        </div>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
                         Pioneering <span class="gradient-text">Generative AI</span> in Work & Public Research
                     </h1>
-                    <p class="text-lg text-slate-200 font-normal max-w-2xl leading-relaxed">
+                    <p class="text-base sm:text-lg text-slate-200 font-normal max-w-2xl leading-relaxed">
                         I am a graduate <strong class="text-white">Doctor of Optometry</strong> with over 8 years of clinical practice, holding an <strong class="text-white">MSc in Public Health</strong> from Swansea University. This space documents my journey in mastering no-code AI tools, automation, and LLM-driven research methodologies to streamline clinical workflows and accelerate health promotion.
                     </p>
                     
                     <div class="flex flex-wrap gap-4 pt-4">
-                        <a href="#submissions" class="px-8 py-4 bg-goldBrand-500 hover:bg-goldBrand-600 text-tealBrand-900 font-bold rounded-xl shadow-lg hover:shadow-xl transition-all flex items-center gap-2 transform hover:-translate-y-0.5">
+                        <a href="#submissions" class="px-6 py-3.5 bg-goldBrand-500 hover:bg-goldBrand-600 text-tealBrand-900 font-bold rounded-xl shadow-lg hover:shadow-xl transition-all flex items-center gap-2 transform hover:-translate-y-0.5 text-sm">
                             <i class="fa-solid fa-code-branch"></i> View Weekly Submissions
                         </a>
-                        <a href="#course" class="px-8 py-4 bg-transparent border-2 border-white/30 hover:border-white text-white font-bold rounded-xl transition-all flex items-center gap-2">
+                        <a href="#course" class="px-6 py-3.5 bg-transparent border-2 border-white/30 hover:border-white text-white font-bold rounded-xl transition-all flex items-center gap-2 text-sm">
                             The Course Syllabus <i class="fa-solid fa-arrow-right"></i>
                         </a>
                     </div>
@@ -570,7 +597,7 @@
                         </p>
                     </div>
                     <div>
-                        <a href="javascript:void(0)" onclick="openSubmissionModal('Week 3: Synthesis System & Lit-Reviews', 'Compiled literature inputs mapping out technological aids in community eye care using Elicit, resulting in automated summaries that dynamically extract key trial methodologies.')" class="w-full text-center block px-4 py-2.5 bg-slate-100 hover:bg-tealBrand-600 hover:text-white transition-all text-tealBrand-800 font-semibold text-xs rounded-xl">
+                        <a href="javascript:void(0)" onclick="openSubmissionModal('Week 3: Synthesis System & Lit-Reviews', 'Compiled literature reviews mapping out technological aids in community eye care using Elicit, resulting in automated summaries that dynamically extract key trial methodologies.')" class="w-full text-center block px-4 py-2.5 bg-slate-100 hover:bg-tealBrand-600 hover:text-white transition-all text-tealBrand-800 font-semibold text-xs rounded-xl">
                             Explore Submission Details
                         </a>
                     </div>
